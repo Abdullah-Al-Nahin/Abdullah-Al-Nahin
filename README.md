@@ -2,8 +2,9 @@
 
 **Full-Stack Software Engineer — Enterprise ERP, E-Commerce Web Applications & AI Automation**
 
-I am **Abdullah Al Nahin**, a Software Engineer based in **Dhaka, Bangladesh** (Computer Science & Engineering at **American International University-Bangladesh — AIUB**). I architect and ship full-stack web platforms, real-time inventory/ERP systems, desktop applications, and automated LLM evaluation & browser workflows using **TypeScript, Next.js, React, Node.js, C# (.NET), Python, and PostgreSQL**.
+I am **Abdullah Al Nahin**, a Software Engineer based in **Dhaka, Bangladesh** (Computer Science & Engineering at **American International University-Bangladesh — AIUB**) and builder at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)**. I architect and ship full-stack web platforms, real-time inventory/ERP systems, desktop applications, and automated LLM evaluation & browser workflows using **TypeScript, Next.js, React, Node.js, C# (.NET), Python, and PostgreSQL**.
 
+- **Studio:** [quantumsoftwarelabs.dev](https://quantumsoftwarelabs.dev)
 - **Portfolio:** [abdullah-al-nahin.github.io](https://abdullah-al-nahin.github.io)
 - **Email:** [abdullahalnahin6@gmail.com](mailto:abdullahalnahin6@gmail.com)
 - **Location:** Dhaka, Bangladesh
@@ -14,6 +15,7 @@ I am **Abdullah Al Nahin**, a Software Engineer based in **Dhaka, Bangladesh** (
 
 | Project | Stack | Live / Publication | Summary |
 | :--- | :--- | :--- | :--- |
+| **[Quantum Software Labs](https://quantumsoftwarelabs.dev)** | Next.js, TypeScript, Cloud Architecture | [quantumsoftwarelabs.dev](https://quantumsoftwarelabs.dev) | Senior software engineering studio delivering full-stack SaaS, ERP platforms, and AI-enabled web systems. |
 | **[PharmaPulse ERP & POS](https://github.com/Abdullah-Al-Nahin/pharmapulse)** | TypeScript, React 19, Express, Prisma, PostgreSQL | [Live App](https://pharmapulse-pi.vercel.app) | Full-stack Pharmacy Operations ERP featuring POS billing, real-time FEFO inventory deduction, Excel-style chalan inward, and supplier ledgers. |
 | **[Vincent & Vintage](https://github.com/Abdullah-Al-Nahin/vincentandvintage)** | Next.js 15, Tailwind CSS, Neon PostgreSQL | [Live Store](https://vincentandvintage.vercel.app) | Production menswear e-commerce web application backed by Serverless PostgreSQL and automated client-side PDF invoicing. |
 | **[Agent-Eval-Harness](https://github.com/Abdullah-Al-Nahin/agent-eval-harness)** | Python 3.10+, Subprocess Sandboxing | [DOI: 10.5281/zenodo.23515338](https://doi.org/10.5281/zenodo.23515338) | Modular benchmark harness for evaluating LLM agents on code synthesis, Pass@1 accuracy, automated error recovery, and static verification. |
