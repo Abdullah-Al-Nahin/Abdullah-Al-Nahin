@@ -2,7 +2,7 @@
 
 **Full-Stack Software Engineer — Enterprise ERP, E-Commerce Web Applications & AI Automation**
 
-I am **Abdullah Al Nahin**, a Software Engineer based in **Dhaka, Bangladesh** (Computer Science & Engineering at **American International University-Bangladesh — AIUB**) and builder at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)**. I architect and ship full-stack web platforms, real-time inventory/ERP systems, desktop applications, and automated LLM evaluation & browser workflows using **TypeScript, Next.js, React, Node.js, C# (.NET), Python, and PostgreSQL**.
+I am **Abdullah Al Nahin**, a Software Engineer based in **Dhaka, Bangladesh** (Computer Science & Engineering at **American International University-Bangladesh — AIUB**) and builder at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)**. I architect and ship full-stack web platforms, real-time inventory/ERP systems, desktop applications, and automated LLM evaluation & browser workflows using **TypeScript, Next.js, React.js, Node.js, C# (.NET), Python, and PostgreSQL**.
 
 - **Studio:** [quantumsoftwarelabs.dev](https://quantumsoftwarelabs.dev)
 - **Portfolio:** [abdullah-al-nahin.github.io](https://abdullah-al-nahin.github.io)
